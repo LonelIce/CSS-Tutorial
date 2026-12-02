@@ -152,3 +152,16 @@
 		10px 5px 8px rgb(31 8, 230, 0.1),
 		-5px -10px 20px rgb(0, 33, 255);
 }
+
+.columnEx {
+	border: 1px black solid;
+	column-count: 3; /*Указываем количество колонок*/
+	column-gap: 2em; /*Указываем промежутки между колонками*/
+	column-rule: 1px dotted black; /*Отображение линии между колонками*/
+	/*-webkit-column-count: 3; /*Для Chrome и Safari*/
+	/*-webkit-column-gap: 2em; /*Для Chrome и Safari*/
+	/*-webkit-column-rule: 1px dotted black; /*Для Chrome и Safari*/
+	/*-moz-column-count: 3; /*Для Firefox*/
+	/*-moz-column-gap: 2em; /*Для Firefox*/
+	/*-moz-column-rule: 1px dotted black; /*Для Firefox*/
+}

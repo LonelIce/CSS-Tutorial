@@ -37,7 +37,7 @@ margin: 0 10px 20px 5px;/*сверху, справа, снизу, слева*/
                 </code>
               </pre>
 						</div>
-						Нюансы
+						<h4>Нюансы</h4>
 						<ul>
 							<li>
 								Если сталкиваются верхнее и нижнее поле разных элементов, то они
@@ -151,7 +151,7 @@ display: none;/*скрывает элементы*/
 							<div class="b-hidden border-present">hidden</div>
 						</div>
 						<div>
-							Нюансы
+							<h4>Нюансы</h4>
 							<ul>
 								<li>Последовательность указания свойств неважна</li>
 								<li>
@@ -229,8 +229,8 @@ border-top-color: green;
                 </code>
               </pre>
 						</div>
+						<h6>Пример</h6>
 						<div>
-							Результат:
 							<div class="bg-c1 bg">background-color: rgb(247,226,155);</div>
 							<div class="bg-c2 bg">
 								background-color: rgba(9, 218, 19, 0.1)
@@ -245,7 +245,7 @@ border-top-color: green;
 							</div>
 						</div>
 						<div>
-							Нюансы
+							<h4>Нюансы</h4>
 							<ul>
 								<li>
 									Точечная и пунктирная граница сливается с фоновым цветом, это
@@ -271,6 +271,7 @@ border-top-color: green;
 	border-radius: 1em 2em 1.5em .75em;
                 </code>
               </pre>
+							<h6>Пример</h6>
 						</div>
 						<div class="br-r1">border-radius: 20px;</div>
 						<div class="br-r2">border-radius: 0 30px 10px 20px;</div>
@@ -295,8 +296,8 @@ text-shadow: 0 0 8px 2px rgba(31, 8, 230, 0.1);
                 </code>
               </pre>
 						</div>
+						<h6>Пример</h6>
 						<div>
-							Пример
 							<div class="b-sh1 b-sh">
 								box-shadow: inset 0 0 8px 2px rgba(31, 8, 230, 0.1);
 							</div>
@@ -311,7 +312,7 @@ text-shadow: 0 0 8px 2px rgba(31, 8, 230, 0.1);
 								rgb(0,33,255);
 							</div>
 						</div>
-						Нюансы
+						<h4>Нюансы</h4>
 						<ul>
 							<li>Значения в px или em;</li>
 							<li>Задавать цвет лучше в RGBA;</li>
@@ -339,7 +340,7 @@ text-shadow: 0 0 8px 2px rgba(31, 8, 230, 0.1);
                 </code>
               </pre>
 						</div>
-						Нюансы
+						<h4>Нюансы</h4>
 						<ul>
 							<li>
 								В целом хорошая практика вставлять это правило для всех
@@ -391,7 +392,7 @@ center center / 50% auto no-repeat; /*background-image/background-position/backg
 								</code>
 							</pre>
 						</div>
-						Нюансы
+						<h4>Нюансы</h4>
 						<ul>
 							<li>
 								Если указывается background-size и background-position, то их
@@ -420,7 +421,7 @@ background-image: url(https://i.pinimg.com/736x/2f/76/32/2f76324998c30661897575d
 								</code>
 							</pre>
 						</div>
-						Нюансы
+						<h4>Нюансы</h4>
 						<ul>
 							<li>
 								Можно сделать составное фоновое изображение (разделять запятой).
@@ -547,7 +548,7 @@ body {
 								</code>
 							</pre>
 						</div>
-						Нюансы
+						<h4>Нюансы</h4>
 						<ul>
 							<li>
 								Может возникнуть проблема с позиционированием изображения по
@@ -591,7 +592,7 @@ background-attachment: scroll; /*По умолчанию*/
 									</code>
 								</pre>
 						</div>
-						Нюансы
+						<h4>Нюансы</h4>
 						<ul>
 							<li>
 								Эффективно используется со свойством
@@ -617,6 +618,54 @@ background-attachment: scroll; /*По умолчанию*/
 								</code>
 							</pre>
 						</div>
+					</article>
+				</li>
+				<li>
+					<article>
+						<h2>column-rule</h2>
+						<span class="description"
+							>Позволяет сделать несколько колонов в одном блоке</span
+						>
+						<div>
+							CSS
+							<pre>
+									<code>
+	border: 1px black solid;
+	column-count: 3; /*Указываем количество колонок*/
+	column-gap: 2em; /*Указываем промежутки между колонками*/
+	column-rule: 1px dotted black; /*Отображение линии между колонками*/
+	-webkit-column-count: 3;/*Для Chrome и Safari*/
+	-webkit-column-gap: 2em;/*Для Chrome и Safari*/
+	-webkit-column-rule: 1px dotted black;/*Для Chrome и Safari*/
+	-moz-column-count: 3; /*Для Firefox*/
+	-moz-column-gap: 2em; /*Для Firefox*/
+	-moz-column-rule: 1px dotted black; /*Для Firefox*/
+									</code>
+								</pre>
+						</div>
+
+						<div class="columnEx">
+							Lorem, ipsum dolor sit amet consectetur adipisicing elit. Possimus
+							quo nobis nulla. Quaerat numquam ullam delectus corporis aliquam
+							magnam consectetur? Voluptatibus cupiditate voluptas inventore
+							pariatur, tenetur eaque consequuntur veritatis est? Vitae minus et
+							nulla assumenda, velit, laboriosam quas illo voluptatum minima
+							reiciendis at tenetur doloremque totam veniam ratione impedit quam
+							repudiandae placeat dolore? Nam aliquid nemo modi debitis aut
+							numquam? Aperiam, ut atque. Facilis rerum doloremque alias
+							voluptas repudiandae quia laboriosam modi, iure fugiat voluptate
+							dolorum fuga rem ipsum assumenda. Vero id accusamus unde quidem
+							ratione, animi necessitatibus laborum mollitia! Ipsum sunt tempore
+							incidunt iusto nobis architecto eligendi temporibus eius ut, quod
+							sapiente molestiae accusamus maxime veniam optio dolores molestias
+							alias repellat. Provident excepturi alias velit iusto inventore
+							dolorum possimus?
+						</div>
+						<h4>Нюансы</h4>
+						<ul>
+							<li>Необходимо использовать вендорные префиксы (уточняй...);</li>
+							<li>Не поддердивается в IE9 и ниже</li>
+						</ul>
 					</article>
 				</li>
 			</ul>
