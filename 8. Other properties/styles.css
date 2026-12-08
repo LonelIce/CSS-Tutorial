@@ -165,8 +165,3 @@
 	/*-moz-column-gap: 2em; /*Для Firefox*/
 	/*-moz-column-rule: 1px dotted black; /*Для Firefox*/
 }
-
-* {
-	visibility: hidden; /*Делает элемент невидимым*/
-	visibility: visible; /*Делает элемент видимым*/
-}
